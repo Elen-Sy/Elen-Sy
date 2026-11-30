@@ -2,7 +2,11 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090611,25:24103B,55:4B176D,80:7A183A,100:1A0B24&height=210&section=header&text=ELEN-SY&fontSize=54&fontColor=E8D7FF&animation=fadeIn&fontAlignY=38&desc=WEB%20DEVELOPMENT%20%7C%20DARK%20SANCTUARY&descSize=15&descAlignY=62" width="100%" alt="Dark purple and crimson header" />
 ☾ `She / Her` · `DAW Student` · `Creature of the night` ☽
 “Even in the shadows, there is always something worth discovering.” 🐈‍⬛
+  <br><br>
+  <img src="./ritual.jpg" width="60%" alt="Purple and crimson divider" /><br>
 </div>
+
+
 
 🕯️ About me
 > **A quiet summoner in a realm made of code.**
@@ -33,7 +37,7 @@
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Elen-Sy&layout=compact&hide_border=true&bg_color=100B18&title_color=D8B4FE&text_color=EAD7FF" alt="Top languages" />
 </div>
 
-<img src="./goFourDarkDevasOfDestruction" width="50%" alt="Purple and crimson divider" />
+<img src="./goFourDarkDevasOfDestruction" width="50%" alt="go_devas!" />
 
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:100B18,30:35144C,65:762C78,85:7A183A,100:090611&height=140&section=footer" width="100%" alt="Dark purple footer" />
